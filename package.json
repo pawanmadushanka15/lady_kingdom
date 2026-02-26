@@ -1,0 +1,11 @@
+{
+    "name": "lady-kingdom",
+    "version": "1.0.0",
+    "description": "Lady Kingdom - Premium Textile E-Commerce",
+    "scripts": {
+        "install-all": "cd backend && npm install && cd ../frontend && npm install",
+        "build": "cd frontend && npm run build",
+        "start": "cd backend && node server.js",
+        "seed": "cd backend && node seed.js"
+    }
+}
